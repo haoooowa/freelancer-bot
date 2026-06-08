@@ -1,0 +1,397 @@
+{
+  "cookies": [
+    {
+      "name": "_GRECAPTCHA",
+      "value": "09AKhCRwixUlXbMVb8C7f8gAeXsAlE56wdEdMK3ZNJxGG0Chba8xOzye9C_TCxrIGG13RClpRv9MoAJzxU28eQwZk",
+      "domain": "www.recaptcha.net",
+      "path": "/recaptcha",
+      "expires": 1795852901.390216,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_tracking_session",
+      "value": "d2b731e5-e09d-f70f-9912-84f7d8abd707",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1811836864,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "session2",
+      "value": "bef6ac5589082ec0691889d86dfd39e4274ff2fd40292bd7d6096111ab074a9f784ad74c2a312806",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1811836864,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_fbp",
+      "value": "fb.1.1780300865933.689227723604996751",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1788076903,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "MUID",
+      "value": "01851E56CB2168081167093DCAB06955",
+      "domain": ".bing.com",
+      "path": "/",
+      "expires": 1813996866.943661,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "MR",
+      "value": "0",
+      "domain": ".bat.bing.com",
+      "path": "/",
+      "expires": 1780905666.94373,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_gid",
+      "value": "GA1.2.2136191890.1780300866",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1780387302,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_gat_gtag_UA_223765_6",
+      "value": "1",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1780300926,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "thx_guid",
+      "value": "982c6a5b5aa20e8eed5a4003fa5e7dcd",
+      "domain": "cdn1.f-cdn.com",
+      "path": "/",
+      "expires": 1814860866.386811,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "tmx_guid",
+      "value": "AAzaNeglA8Z4i56gHthrm50_K3uYPEDKqN3yoRl9g6xUyoJvoSzdycMEvN0jiBTcp8bTWPXpE2jnzAPFvM-Tf0GtOeWH_w",
+      "domain": "cdn1.f-cdn.com",
+      "path": "/",
+      "expires": 1814860866.386914,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "dicbo_id",
+      "value": "%7B%22dicbo_fetch%22%3A1780300866450%7D",
+      "domain": "www.freelancer.com",
+      "path": "/",
+      "expires": 1780301166,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "li_sugr",
+      "value": "95195576-c798-436f-b546-1f5fecf5ff3e",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1788076867.318768,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "UserMatchHistory",
+      "value": "AQLNs-sM45fQ8AAAAZ6CM2VNUt9FM6HttIR3ak_4yqujXg4TdMedMhV50SJPn6vz7sJbzuW3kX5E2A",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1782892866.805428,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AnalyticsSyncHistory",
+      "value": "AQL_DW7fSxeZ3QAAAZ6CM2VNdq4saSlUA_bJJnpibGDEo6p84pbw8jP96J71Mb1kOWzLw3EMtgw9Ve0Qq1eI7A",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1782892866.805466,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bcookie",
+      "value": "\"v=2&ebf8f6e5-9bc8-43da-8c57-74fc375083a1\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1811836868.318851,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "lidc",
+      "value": "\"b=OGST04:s=O:r=O:a=O:p=O:g=3754:u=1:x=1:i=1780300867:t=1780387267:v=2:sig=AQE58taAoImoZ3V2pu_Rb9OnjrKw5kjS\"",
+      "domain": ".linkedin.com",
+      "path": "/",
+      "expires": 1780387267.007576,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "bscookie",
+      "value": "\"v=1&20260601080107180d58a4-6f8b-40c4-8868-8b3eb1abf3baAQF5Hla5HQ1kbwaiTghP0IPEHcmYUpiJ\"",
+      "domain": ".www.linkedin.com",
+      "path": "/",
+      "expires": 1811836867.007487,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "GETAFREE_USER_ID",
+      "value": "93013320",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1782892903.369838,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "GETAFREE_AUTH_HASH_V2",
+      "value": "XX8BaabDyMEopi9wtw3gCRIX0hCAGhcTo75COK3yOO8%3D",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1782892903.369943,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "GETAFREE_NOTNEW",
+      "value": "true",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1814860903.370062,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga",
+      "value": "GA1.2.94d3c7b7-c86e-2d85-80a3-0a8af97396c8",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1814860902.643648,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_ga_31ZQKFK760",
+      "value": "GS2.1.s1780300866$o1$g1$t1780300902$j24$l0$h0",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1814860902.646989,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "qfence",
+      "value": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkZyZWVsYW5jZXJcXEdBRlxcQ29yZVxcSldUXFxKV1QifQ.eyI5MzAxMzMyMCI6MTc4MDMwMDkwMywic3ViIjoicXVpY2tsb2dpbmZlbmNlIiwiaWF0IjoxNzgwMzAwOTAzfQ.hiaIzTx7IWIKCHL9DvuO0YkV6rqmmx790GZQQb5zwqo",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1795852903.370028,
+      "httpOnly": true,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "GETAFREE_LANGUAGE",
+      "value": "en",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1811836903.369999,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "GETAFREE_USER_ID",
+      "value": "93013320",
+      "domain": ".freelancer.cn",
+      "path": "/",
+      "expires": 1782892903.398224,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "GETAFREE_AUTH_HASH_V2",
+      "value": "XX8BaabDyMEopi9wtw3gCRIX0hCAGhcTo75COK3yOO8%3D",
+      "domain": ".freelancer.cn",
+      "path": "/",
+      "expires": 1782892903.398278,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "AWSALB",
+      "value": "3xm3d6sT0mMvQcRhc6PP9TR17gXofsvSeCQUa8lTsm2a+QrxBgmVdoezdBx34BdJECx8sM38P9bgvD6OdeuKBsV5ssTJqUJFijxhasS4ouadp2B9vd4Rf+c7LDZh",
+      "domain": "notifications.freelancer.com",
+      "path": "/",
+      "expires": 1780905703.403002,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "AWSALBCORS",
+      "value": "3xm3d6sT0mMvQcRhc6PP9TR17gXofsvSeCQUa8lTsm2a+QrxBgmVdoezdBx34BdJECx8sM38P9bgvD6OdeuKBsV5ssTJqUJFijxhasS4ouadp2B9vd4Rf+c7LDZh",
+      "domain": "notifications.freelancer.com",
+      "path": "/",
+      "expires": 1780905703.403119,
+      "httpOnly": false,
+      "secure": true,
+      "sameSite": "None"
+    },
+    {
+      "name": "_uetsid",
+      "value": "0a86d7505d9011f1be8657244aba6203|dpl2mf|2|g6j|0|2343",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1780387303,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    },
+    {
+      "name": "_uetvid",
+      "value": "0a86c4605d9011f1b1fb691fafbd6e7e|1mcshj|1780300904216|2|1|bat.bing.com/p/insights/c/a",
+      "domain": ".freelancer.com",
+      "path": "/",
+      "expires": 1813996904,
+      "httpOnly": false,
+      "secure": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "origins": [
+    {
+      "origin": "https://www.freelancer.com",
+      "localStorage": [
+        {
+          "name": "deviceToken",
+          "value": "eyJhbGciOiJIUzI1NiIsInN2IjoiMSIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJmcmVlbGFuY2VyLmNvbS9hdXRoIiwiaWF0IjoxNzgwMzAwOTAxLCJkZXZpY2VfaWQiOiJqQ1A5L21hU1ZwRlJpOGI0RDFwekV0SGRqRTlIcXhZVSIsInR5cGUiOiJkZXZpY2UtdG9rZW4ifQ.5xCRUhgz9EjSQOcYCqPO0ivRfCB3zx1NVxmEc9wRCAQ"
+        },
+        {
+          "name": "_uetvid_exp",
+          "value": "Sat, 26 Jun 2027 08:01:44 GMT"
+        },
+        {
+          "name": "notificationsInternalGranted",
+          "value": "{\"logged-out\":{\"timeUpdated\":1780300864645,\"timeCreated\":1780300864645,\"item\":false}}"
+        },
+        {
+          "name": "5718FABB002E",
+          "value": "AAyBkws-W8tcC_5Jr-hZDcEZqBefqArVXQ6K_dd_ifOQoBbCDHgPr1zuUq3SADleYy5B4y_GoP27JUGIsC00kVROq8Y6uw"
+        },
+        {
+          "name": "tusSupport",
+          "value": "null"
+        },
+        {
+          "name": "ed73f20edbf2b73",
+          "value": "ff4e7f42914e4194ac18004ea11de88b_1935820866977"
+        },
+        {
+          "name": "_uetsid",
+          "value": "0a86d7505d9011f1be8657244aba6203|dpl2mf|2|g6j|0|2343"
+        },
+        {
+          "name": "_grecaptcha",
+          "value": "09AKhCRwjgiDhAuiTrMmUvHz86EIYaSyvECUiec50ocSGm5FPuWyWynzV1uC6Sb0OTFamQyQXotXfbBu70BBvlS6UQHeqcr0U-wbiAUKtm0kg1-S_qh_iW4wTMfQ23y-hM"
+        },
+        {
+          "name": "tags_session_id",
+          "value": "bef6ac5589082ec0691889d86dfd39e4274ff2fd40292bd7d6096111ab074a9f784ad74c2a312806"
+        },
+        {
+          "name": "lastExternalReferrerTime",
+          "value": "1780300865923"
+        },
+        {
+          "name": "_uetsid_exp",
+          "value": "Tue, 02 Jun 2026 08:01:43 GMT"
+        },
+        {
+          "name": "_uetvid",
+          "value": "0a86c4605d9011f1b1fb691fafbd6e7e|1mcshj|1780300904216|2|1|bat.bing.com/p/insights/c/a"
+        },
+        {
+          "name": "lastExternalReferrer",
+          "value": "empty"
+        },
+        {
+          "name": "li_adsId",
+          "value": "d29546c2-f077-4906-b5f9-2641a2b378f7"
+        },
+        {
+          "name": "trackingBacklog",
+          "value": "{}"
+        }
+      ]
+    },
+    {
+      "origin": "https://www.recaptcha.net",
+      "localStorage": [
+        {
+          "name": "rc::a",
+          "value": "NjlhYnQxcnpmbHc3"
+        },
+        {
+          "name": "rc::f",
+          "value": "0aAL2ClC4uBIp_ivS_pGVmFnmJCVPcTTjWuT7xJu8PCMNqVVzmjfnFaFY3AYnWHMglYDoBbkw"
+        }
+      ]
+    },
+    {
+      "origin": "https://cdn1.f-cdn.com",
+      "localStorage": [
+        {
+          "name": "ed73f20edbf2b73",
+          "value": "b064ebd68a08445a80bc30d2957772cb_1935820867897"
+        },
+        {
+          "name": "5718FABB002E",
+          "value": "AAzX48gBI1R3LvqhavP77pC3K_JRqpgNXd_fFfDTNV7vomS5Namjpz654BlqALkGGTiJuAymJKs5BMPf6wr8xb7McHykug"
+        }
+      ]
+    }
+  ]
+}
